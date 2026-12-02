@@ -142,9 +142,10 @@
     .download-image {
       display: block;
       width: 100%;
-      max-width: 650px;
+      max-width: 100%;
       height: auto;
-      margin: 1rem auto 1.25rem;
+      object-fit: contain;
+      margin: 1rem 0 1.25rem;
       border-radius: 8px;
     }
 
@@ -175,9 +176,6 @@
       gap: .5rem;
     }
 
-    @media (min-width: 48rem) {
-      .cards { grid-template-columns: repeat(2, 1fr); }
-    }
     @media (max-width: 42rem) {
       header .wrap { align-items: flex-start; flex-direction: column; }
       nav { gap: .55rem 1rem; }
@@ -215,11 +213,11 @@
         <h2>Software</h2>
         <div class="cards">
           <article class="card">
-            <div class="art-panel alt">Instruments</div>
-            <h3>VST Instruments</h3>
-            <p>Explore software instruments and creative tools for making sounds (Ok, I said free but you can always buy me a coffee, just look for the coffee cup on the bottom right).</p>
+            <div class="art-panel alt">Instruments &amp; Effects</div>
+            <h3>VST Instruments &amp; Effects</h3>
+            <p>Explore software instruments and creative effects for making sounds and shaping your music. If you enjoy the tools, you can always buy me a coffee using the cup at the bottom right.</p>
 
-            <!-- Sentinel download section -->
+            <!-- Add, remove or rearrange VST download items whenever you like. -->
             <div class="download-item">
               <h3>Sentinel</h3>
               <img src="images/sentinel1.png" alt="Sentinel synth" class="download-image">
@@ -227,14 +225,7 @@
               <p>Version 1.0 · Disk image. AU2 and VST3 formats, MAC OS only for both Intel or Silicon</p>
               <a class="btn" href="downloads/Sentinel-1.0.0.dmg" download>Download Sentinel</a>
             </div>
-          </article>
 
-          <article class="card">
-            <div class="art-panel alt">Other</div>
-            <h3>Effects</h3>
-            <p>Various tools to help your creativity (If you're feeling generous just look for the coffee cup on the bottom right).</p>
-
-            <!-- EPICSPACE download section -->
             <div class="download-item">
               <h3>EPICSPACE</h3>
               <img src="images/epicspace1.png" alt="EPICSPACE FX" class="download-image">
@@ -243,7 +234,6 @@
               <a class="btn" href="downloads/EPICSPACE-1.0.0.dmg" download>Download EPICSPACE</a>
             </div>
 
-            <!-- DubPlanet download section -->
             <div class="download-item">
               <h3>DubPlanet</h3>
               <img src="images/dubplanet1.png" alt="DubPlanet FX" class="download-image">
@@ -252,7 +242,6 @@
               <a class="btn" href="downloads/DubPlanet-1.0.0.dmg" download>Download DubPlanet</a>
             </div>
 
-            <!-- METAL download section -->
             <div class="download-item">
               <h3>METAL</h3>
               <img src="images/metal1.png" alt="METAL FX" class="download-image">
@@ -261,7 +250,6 @@
               <a class="btn" href="downloads/METAL-1.0.0.dmg" download>Download METAL</a>
             </div>
 
-            <!-- FUZZ download section -->
             <div class="download-item">
               <h3>FUZZ</h3>
               <img src="images/fuzz1.png" alt="FUZZ FX" class="download-image">
